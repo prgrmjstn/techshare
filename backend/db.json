@@ -1,0 +1,26 @@
+{
+  "articles": [
+    {
+      "id": "1",
+      "title": "React Hooksの完全理解",
+      "content": "## React Hooksの使い方\n\n- reactのコンポーネントで状態を扱える。\n- useEffectは外部データの取得などに使える。",
+      "author": "Tech Taro",
+      "createdAt": "2026-05-14"
+    },
+    {
+      "id": "2",
+      "title": "Tailwind CSSで爆速コーディング",
+      "content": "## 余白の付け方\n\n- p-4を使うと、要素の内側に余白を付けられる。",
+      "author": "Front Engineer",
+      "createdAt": "2026-05-15"
+    },
+    {
+      "title": "動作確認",
+      "content": "## テスト\n\n- 投稿できるか確認する",
+      "author": "Tech Taro",
+      "createdAt": "2026-12-18",
+      "id": "D5Q37jwYn-o"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
